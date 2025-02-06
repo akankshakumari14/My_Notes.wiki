@@ -9,7 +9,7 @@ fixed
 absolute
 sticky
 
-Static - Static positioned elements are not affected by the top, bottom, left, and right properties.
+* Static - Static positioned elements are not affected by the top, bottom, left, and right properties.
 
 An element with position: static; is not positioned in any special way; it is always positioned according to the normal flow of the page (normal flow of the page means default layout of html).
 
@@ -37,4 +37,147 @@ This div element has position: static;
 </body>
 </html>
 
+output 👎 
+![image](https://github.com/user-attachments/assets/74f8964a-c1ea-4f52-bbdf-079f395c46e9)
+
+
+* Relative - An element with position: relative; is positioned relative to its normal position.
+Setting the top, right, bottom, and left properties of a relatively-positioned element will cause it to be adjusted away from its normal position.
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.relative {
+  position: relative;
+  left: 30px;
+  border: 3px solid #73AD21;
+}
+</style>
+</head>
+<body>
+
+<h2>position: relative;</h2>
+
+<p>An element with position: relative; is positioned relative to its normal position:</p>
+
+<div class="relative">
+This div element has position: relative;
+</div>
+
+</body>
+</html>
+
+
+![image](https://github.com/user-attachments/assets/5f555a00-3467-4492-b7ec-1a71a0dd1121)
+
+* Absolute - An element with position: absolute; is positioned relative to the nearest parent.
+  If an absolute positioned element has no positioned ancestors, it uses the document body.
+  Absolute positioned elements are removed from the normal flow, and can overlap elements.
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.relative {
+  position: relative;
+  width: 200px;
+  height: 100px;
+  border: 3px solid #73AD21;
+} 
+
+div.absolute {
+  position: absolute;
+  top: 10px;
+  right: 0;
+  width: 200px;
+  height: 100px;
+  border: 3px solid #73AD21;
+}
+</style>
+</head>
+<body>
+
+<h2>position: absolute;</h2>
+
+<p>An element with position: absolute; is positioned relative to the nearest positioned ancestor (instead of positioned relative to the viewport, like fixed):</p>
+
+<div class="relative">This div element has position: relative;
+  <div class="absolute">This div element has position: absolute;</div>
+</div>
+
+</body>
+</html>
+
+
+![image](https://github.com/user-attachments/assets/c0cfca16-b8bf-46c3-acd9-9cf3e4027af4)
+
+
+* Fixed - An element with position: fixed; is positioned relative to the viewport, which means it always stays in the same place even if the page is scrolled. The top, right, bottom, and left properties are used to position the element.
+
+ Fixed positioned elements are removed from the normal flow.
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.fixed {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  border: 3px solid #73AD21;
+}
+</style>
+</head>
+<body>
+
+<h2>position: fixed;</h2>
+
+<p>An element with position: fixed; is positioned relative to the viewport, which means it always stays in the same place even if the page is scrolled:</p>
+
+<div class="fixed">
+This div element has position: fixed;
+</div>
+
+</body>
+</html>
+
+
+![image](https://github.com/user-attachments/assets/11950ffc-d9e5-413f-b198-51718aa2e975)
+
+* Sticky - Acts like relative but fixed in a/c parent div. 
+Requires top, left, right, or bottom.
+ 
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.sticky {
+  position: sticky;
+  top: 0;
+  padding: 5px;
+  background-color: #cae8ca;
+  border: 2px solid #4CAF50;
+}
+</style>
+</head>
+<body>
+
+<p>Try to <b>scroll</b> inside this frame to understand how sticky positioning works.</p>
+
+<div class="sticky">I am sticky!</div>
+
+<div style="padding-bottom:2000px">
+  <p>In this example, the sticky element sticks to the top of the page (top: 0), when you reach its scroll position.</p>
+  <p>Scroll back up to remove the stickyness.</p>
+  <p>Some text to enable scrolling.. Lorem ipsum dolor sit amet, illum definitiones no quo, maluisset concludaturque et eum, altera fabulas ut quo. Atqui causae gloriatur ius te, id agam omnis evertitur eum. Affert laboramus repudiandae nec et. Inciderint efficiantur his ad. Eum no molestiae voluptatibus.</p>
+  <p>Some text to enable scrolling.. Lorem ipsum dolor sit amet, illum definitiones no quo, maluisset concludaturque et eum, altera fabulas ut quo. Atqui causae gloriatur ius te, id agam omnis evertitur eum. Affert laboramus repudiandae nec et. Inciderint efficiantur his ad. Eum no molestiae voluptatibus.</p>
+</div>
+
+</body>
+</html>
+
+
+![image](https://github.com/user-attachments/assets/d0b795fd-4549-4ac9-84d5-b4608cdccea6)
 
