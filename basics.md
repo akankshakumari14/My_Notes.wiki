@@ -2,11 +2,15 @@
 
 We can divide CSS selectors into five categories:
 
-Simple selectors (select elements based on name, id, class)
-[Combinator selectors](select elements based on a specific relationship between them)
-[Pseudo-class selectors](select elements based on a certain state)
-[Pseudo-elements selectors] (select and style a part of an element)
-[Attribute selectors] (select elements based on an attribute or attribute value)
+1. Simple selectors (select elements based on name, id, class)
+
+2. [Combinator selectors](select elements based on a specific relationship between them)
+
+3. [Pseudo-class selectors](select elements based on a certain state)
+
+4. [Pseudo-elements selectors] (select and style a part of an element)
+
+5. [Attribute selectors] (select elements based on an attribute or attribute value)
 
 
 In Simple selectors
@@ -18,6 +22,7 @@ grouping selector = p, div , ...
 
 
 In Combinator selectors
+
  There are four different combinators in CSS:
 Descendant combinator (space)  --- descented selected --  div p
 <div> 
@@ -37,6 +42,7 @@ Child combinator (>) -- only child selected -- div > p  [read more](https://www.
 
 
 ajacent sibling combinator (+) -- div + p -- div ke bgl wala div [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_pluss)
-Subsequent-sibling combinator (~) -- div ~ p  -- jo sibling hoga div ka p [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_tilde)
+
+General-sibling combinator (~) -- div ~ p  -- jo sibling hoga div ka p [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_tilde)
 
  
