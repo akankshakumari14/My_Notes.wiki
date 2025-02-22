@@ -26,6 +26,7 @@ element = p
 grouping selector = p, div , ...
 
 
+
 In Combinator selectors
 
  There are four different combinators in CSS:
@@ -47,6 +48,7 @@ Child combinator (>) -- only child selected -- div > p  [read more](https://www.
   </section>
   <p>Paragraph 4 in the div.</p>
 </div>
+
 
 
 ajacent sibling combinator (+) -- div + p -- div ke bgl wala div [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_pluss)
