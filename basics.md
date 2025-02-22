@@ -97,4 +97,20 @@ After (::after) – Inserts content after an element
 p::after { content: " ✔"; }
 
 
+
+##Attribute Selector
+
+
+Attribute Selector ([attribute]) – Selects elements with a specific attribute
+
+
+input[type="text"] { border: 1px solid blue; }
+
+a[target] {
+  background-color: yellow;
+}
+
+
+
+
  
