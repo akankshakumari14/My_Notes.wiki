@@ -55,4 +55,46 @@ ajacent sibling combinator (+) -- div + p -- div ke bgl wala div [read more](htt
 
 General-sibling combinator (~) -- div ~ p  -- jo sibling hoga div ka p [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_tilde)
 
+
+
+
+## Pseudo-Classes
+
+- Hover (:hover) – Applies when hovering over an element
+
+a:hover { color: red; }
+
+-First Child (:first-child) – Selects the first child of a parent
+
+ul li:first-child { font-weight: bold; }  -- li jis parent ka first child wo [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_first-child1)
+
+
+- nth Child - selects specific 
+
+ul li:nth-child(3);
+
+
+##Pseudo Element 
+
+-First Letter (::first-letter) – Styles the first letter
+
+p::first-letter { font-size: 2em; }
+
+
+- First Line (::first-line) – Styles the first line
+
+
+p::first-line { font-weight: bold; }
+
+
+Before (::before) – Inserts content before an element
+
+p::before { content: "📌 "; }
+
+
+After (::after) – Inserts content after an element
+
+p::after { content: " ✔"; }
+
+
  
