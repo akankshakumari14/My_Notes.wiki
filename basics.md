@@ -112,5 +112,18 @@ a[target] {
 
 
 
+# Text Shadow
 
- 
+text-shadow: horizontal-offset vertical-offset blur-radius color;
+
+horizontal-offset → Moves the shadow left (-) or right (+).
+
+vertical-offset → Moves the shadow up (-) or down (+).
+
+blur-radius (optional) → Defines the blur effect (higher = softer).
+
+color → Defines the shadow color.
+
+ h1 {
+  text-shadow: 2px 2px 4px gray;
+}
