@@ -14,22 +14,30 @@ We can divide CSS selectors into five categories:
 
 
 In Simple selectors
+
 class = .ak
+
 id = #ak
+
 universal = *
+
 element = p
+
 grouping selector = p, div , ...
 
 
 In Combinator selectors
 
  There are four different combinators in CSS:
+
 Descendant combinator (space)  --- descented selected --  div p
+
 <div> 
   <p>akk</p>
 </div>
 
 Child combinator (>) -- only child selected -- div > p  [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_element)
+
 <div>
   <p>Paragraph 1 in the div.</p>
   <p>Paragraph 2 in the div.</p>
