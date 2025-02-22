@@ -1,4 +1,4 @@
-->>>>>  Selector
+->>>>>  # Selector
 
 We can divide CSS selectors into five categories:
 
@@ -13,7 +13,7 @@ We can divide CSS selectors into five categories:
 5. [Attribute selectors] (select elements based on an attribute or attribute value)
 
 
-In Simple selectors
+## In Simple selectors
 
 class = .ak
 
@@ -27,17 +27,17 @@ grouping selector = p, div , ...
 
 
 
-In Combinator selectors
+## In Combinator selectors
 
  There are four different combinators in CSS:
 
-Descendant combinator (space)  --- descented selected --  div p
+### Descendant combinator (space)  --- descented selected --  div p
 
 <div> 
   <p>akk</p>
 </div>
 
-Child combinator (>) -- only child selected -- div > p  [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_element)
+### Child combinator (>) -- only child selected -- div > p  [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_element)
 
 <div>
   <p>Paragraph 1 in the div.</p>
@@ -51,54 +51,54 @@ Child combinator (>) -- only child selected -- div > p  [read more](https://www.
 
 
 
-ajacent sibling combinator (+) -- div + p -- div ke bgl wala div [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_pluss)
+### ajacent sibling combinator (+) -- div + p -- div ke bgl wala div [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_pluss)
 
-General-sibling combinator (~) -- div ~ p  -- jo sibling hoga div ka p [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_tilde)
-
-
+### General-sibling combinator (~) -- div ~ p  -- jo sibling hoga div ka p [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_sel_element_tilde)
 
 
-## Pseudo-Classes
 
-- Hover (:hover) – Applies when hovering over an element
 
-a:hover { color: red; }
+##  Pseudo-Classes
 
--First Child (:first-child) – Selects the first child of a parent
+- ### Hover (:hover) – Applies when hovering over an element
+
+ a:hover { color: red; }
+
+-### First Child (:first-child) – Selects the first child of a parent
 
 ul li:first-child { font-weight: bold; }  -- li jis parent ka first child wo [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss_first-child1)
 
 
-- nth Child - selects specific 
+- ### nth Child - selects specific 
 
 ul li:nth-child(3);
 
 
-##Pseudo Element 
+## Pseudo Element 
 
--First Letter (::first-letter) – Styles the first letter
+-###  First Letter (::first-letter) – Styles the first letter
 
 p::first-letter { font-size: 2em; }
 
 
-- First Line (::first-line) – Styles the first line
+- ###  First Line (::first-line) – Styles the first line
 
 
 p::first-line { font-weight: bold; }
 
 
-Before (::before) – Inserts content before an element
+### Before (::before) – Inserts content before an element
 
 p::before { content: "📌 "; }
 
 
-After (::after) – Inserts content after an element
+### After (::after) – Inserts content after an element
 
 p::after { content: " ✔"; }
 
 
 
-##Attribute Selector
+## Attribute Selector
 
 
 Attribute Selector ([attribute]) – Selects elements with a specific attribute
