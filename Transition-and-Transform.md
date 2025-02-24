@@ -37,3 +37,60 @@ div:hover {
 
 
 [read more](https://www.w3schools.com/css/tryit.asp?filename=trycss3_transition4)
+
+
+### shorthand for transition - (tansition-property, transition-duration, transition-timing-function, transition-delay)
+
+transition : all 0.1s ease-in 0.5;
+
+
+# Transform - transform property is used to apply transformations to elements, such as rotating, scaling, skewing, or translating (moving) them.
+                +y
+                |
++x -------------|-------------- -x
+                |
+                |
+               -Y
+1) Translate 👎 
+
+ .box {
+
+  transform: translate(50px, 100px); /* Moves 50px right and 100px down */
+
+}
+
+2) Scale 👎 
+
+.box {
+
+  transform: scale(1.5); /* Increases size by 1.5 times */
+
+}
+
+
+3) Rotate 👎 
+
+.box {
+
+  transform: rotate(45deg); /* Rotates the element 45 degrees */
+
+}
+
+4)  Skew 👎 
+
+.box {
+
+  transform: skew(20deg, 10deg); /* Skews X by 20° and Y by 10° */
+
+}
+
+
+
+👍  Note :   Two Types of transform - 2D and 3D
+
+in  2D x and y axes
+
+in  3D x ,y and z axes.
+
+
+
