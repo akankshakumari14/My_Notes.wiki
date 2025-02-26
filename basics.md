@@ -127,3 +127,31 @@ color → Defines the shadow color.
  h1 {
   text-shadow: 2px 2px 4px gray;
 }
+
+
+# box-shadow
+
+box-shadow: h-offset v-offset blur spread color;
+
+h-offset → Shadow ka horizontal position
+
+v-offset → Shadow ka vertical position
+
+blur → Shadow kitna blur hoga
+
+spread → Shadow kitna bada hoga
+
+color → Shadow ka color
+
+
+Example 👍 
+  
+box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.2);
+
+
+# background-gradient
+
+
+
+
+
