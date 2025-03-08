@@ -178,3 +178,49 @@ console.log('value of a is :' ,a );
 ## console.log(y);   // Output: 6 (Value increased after printing)
 
 
+### Function - A block of code which perform particular task , i.e resuable.
+
+
+
+### ex-1-simple :  
+
+function add(a, b) {
+
+###     console.log(a + b); // Prints the sum directly
+
+### }
+
+### add(5, 3); // Output: 8
+
+
+
+
+ex-2-with return:  ### 
+
+         function add(a, b) {
+
+###     return a + b;
+
+### }
+
+### let result = add(5, 3); // result = 8
+
+### console.log(result); // Output: 8
+
+
+
+### ex-3-without return:  
+
+       function add(a, b) {
+
+###     console.log(a + b); // Directly printing the sum
+
+### }
+
+### let result = add(5, 3); // No return value
+
+### console.log(result); // Output: undefined
+
+
+
+
