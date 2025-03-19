@@ -498,5 +498,73 @@ function two
 
 
 
+### Higher orser function (HOF) - function which takes another function as an argument.
 
+
+example - see callback function example , where function one is a hof.
+
+
+### second definition of hof - A function can return another function.
+
+
+function outerFunction() {
+
+    console.log("Outer function executed");
+
+
+    return function innerFunction() {
+
+        console.log("Inner function executed");
+
+    };
+
+}
+
+const returnedFunction = outerFunction(); // Outer function runs, returning inner function
+
+returnedFunction(); // Calling the returned function
+
+
+
+output:- 
+
+Outer function executed
+
+Inner function executed
+
+
+### Explanation:
+
+outerFunction() is called, printing "Outer function executed".
+
+Instead of returning a value, it returns another function (innerFunction).
+
+We store the returned function in returnedFunction.
+
+When we call returnedFunction(), it executes innerFunction, printing "Inner function executed".
+
+
+
+
+### Closures - In closure ,Inner function access outer function variable.
+
+
+function outerFunction() {
+
+    let outerVar = "I am from outer function!"; // Outer function variable
+
+
+    function innerFunction() {
+
+        console.log(outerVar); // Inner function remembers outerVar
+
+    }
+
+    return innerFunction; // Returning inner function
+
+}
+
+const closureFunc = outerFunction(); // outerFunction executes and returns innerFunction
+
+closureFunc(); // Output: I am from outer function!
 
