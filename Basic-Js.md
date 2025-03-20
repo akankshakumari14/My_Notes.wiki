@@ -568,3 +568,110 @@ const closureFunc = outerFunction(); // outerFunction executes and returns inner
 
 closureFunc(); // Output: I am from outer function!
 
+
+
+
+### rest operator (...) - grouping of values in form of array.
+
+function sum(...ak) {
+
+    console.log(ak[0] + ak[1] + ak[2]);
+
+}
+
+sum(5, 0, 4);
+
+
+output: 9
+
+
+### Destructuring in obj
+
+
+const person = {
+
+ name: "Akanksha", 
+
+ age: 25,
+
+ city: "Delhi"
+
+ };
+
+
+const { name, age, city } = person;
+
+console.log(name); // Output: Akanksha
+
+console.log(age);  // Output: 25
+
+console.log(city); // Output: Delhi
+
+
+###  Destructuring in func
+
+
+const person = { name: "Akanksha", age: 25, city: "Delhi" };
+
+
+function obj({ name, age, city }) {
+
+    console.log(name);
+
+    console.log(age);
+
+    console.log(city);
+
+}
+
+obj(person);
+
+
+
+
+
+### Spread Operator (...) - The spread operator (...) is used to expand elements of an array, object, or string. It is useful for copying, merging, and passing elements easily.
+
+
+const arr1 = [1, 2, 3];
+
+const arr2 = [...arr1]; // Copying arr1 into arr2
+
+console.log(arr2);
+
+
+output: [1, 2, 3]
+
+
+
+
+### DOM (Document Object Model) -  When a webpage loads, the browser creates a DOM tree, which represents the page's structure.   (In simple word structure of html ).
+
+
+Document
+│
+├── <html>
+│   │
+│   ├── <head>
+│   │   ├── <title>My Page</title>
+│   │
+│   └── <body>
+│       │
+│       ├── <h1>Welcome</h1>
+│       ├── <p>Hello, Akanksha!</p>
+│       ├── <div>
+│       │   ├── <ul>
+│       │   │   ├── <li>Item 1</li>
+│       │   │   ├── <li>Item 2</li>
+│       │   │   ├── <li>Item 3</li>
+│       │
+│       └── <button>Click Me</button>
+
+
+
+
+### What is a Node in the DOM?
+
+### In the DOM (Document Object Model), everything is represented as a node. A node is an individual unit in the DOM tree, such as an element, text, attribute, or even a comment.
+
+
