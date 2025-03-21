@@ -645,7 +645,150 @@ output: [1, 2, 3]
 
 
 
-### DOM (Document Object Model) -  When a webpage loads, the browser creates a DOM tree, which represents the page's structure.   (In simple word structure of html ).
+# Loops in JavaScript
+
+Loops are used to execute a block of code repeatedly as long as a specified condition is met.
+
+---
+
+## 🔹 For Loop  
+
+
+```js
+for (let i = 0; i < 5; i++) {
+    console.log("Iteration:", i);
+}
+```
+
+**Output:**
+```
+Iteration: 0
+Iteration: 1
+Iteration: 2
+Iteration: 3
+Iteration: 4
+```
+
+---
+
+## 🔹 While Loop  
+
+
+```js
+let i = 0;
+while (i < 5) {
+    console.log("While loop iteration:", i);
+    i++;
+}
+```
+
+**Output:**
+```
+While loop iteration: 0
+While loop iteration: 1
+While loop iteration: 2
+While loop iteration: 3
+While loop iteration: 4
+```
+
+---
+
+## 🔹 Do-While Loop  
+
+
+```js
+let i = 5;
+do {
+    console.log("Do-while loop iteration:", i);
+    i++;
+} while (i < 5);
+```
+
+**Output:**
+```
+Do-while loop iteration: 5
+```
+
+---
+
+## 🔹 For-of Loop  
+
+
+```js
+let arr = [10, 20, 30];
+for (let num of arr) {
+    console.log("For-of loop:", num);
+}
+```
+
+**Output:**
+```
+For-of loop: 10
+For-of loop: 20
+For-of loop: 30
+```
+
+---
+
+## 🔹 For-in Loop  
+
+
+```js
+let person = { name: "Akanksha", age: 22, city: "Delhi" };
+for (let key in person) {
+    console.log(`${key}: ${person[key]}`);
+}
+```
+
+**Output:**
+```
+name: Akanksha
+age: 22
+city: Delhi
+```
+
+---
+
+## 🔹 Break Statement  
+Stops the loop immediately.
+
+```js
+for (let i = 1; i <= 5; i++) {
+    if (i === 3) break;
+    console.log("Break at:", i);
+}
+```
+
+**Output:**
+```
+Break at: 1
+Break at: 2
+```
+
+---
+
+## 🔹 Continue Statement  
+
+
+```js
+for (let i = 1; i <= 5; i++) {
+    if (i === 3) continue;
+    console.log("Continue at:", i);
+}
+```
+
+**Output:**
+```
+Continue at: 1
+Continue at: 2
+Continue at: 4
+Continue at: 5
+```
+
+---
+
+
+
 
 
 Document
