@@ -711,7 +711,7 @@ Do-while loop iteration: 5
 
 ---
 
-## 🔹 For-of Loop  
+## 🔹 For-of Loop  - It is for array.
 
 
 ```js
@@ -730,7 +730,7 @@ For-of loop: 30
 
 ---
 
-## 🔹 For-in Loop  
+## 🔹 For-in Loop  - It is for object.
 
 
 ```js
@@ -786,6 +786,75 @@ Continue at: 5
 ```
 
 ---
+
+
+
+
+### 🔹 forEach()- it does not return anything; it only executes the function on each item.
+Used for iteration (performing an action on each element).
+
+Does not return a new array.
+
+Used when you only want to perform a task, not create a new array.
+
+
+Example: Print each element
+
+let numbers = [1, 2, 3, 4, 5];
+
+numbers.forEach(function(num) {
+    console.log(num);  // Prints each number
+});
+
+
+
+✅ Output:
+
+Copy
+Edit
+1
+2
+3
+4
+5
+
+
+### 🔹 map() - ✅ The map() method returns a new array 
+Creates and returns a new array by modifying each element.
+
+Does not change the original array.
+
+Example: Double each number
+
+
+let numbers = [1, 2, 3, 4, 5];
+
+let doubled = numbers.map(function(num) {
+    return num * 2;
+});
+
+console.log(doubled); // Output: [2, 4, 6, 8, 10]
+
+
+### 🔹 filter()
+
+
+
+Creates and returns a new array with elements that match a condition.
+
+Does not modify the original array.
+
+Example: Get only even numbers
+
+
+let numbers = [1, 2, 3, 4, 5, 6];
+
+let evenNumbers = numbers.filter(function(num) {
+    return num % 2 === 0;
+});
+
+console.log(evenNumbers); // Output: [2, 4, 6]
+
 
 
 
