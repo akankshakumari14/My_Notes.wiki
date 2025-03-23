@@ -858,8 +858,8 @@ console.log(evenNumbers); // Output: [2, 4, 6]
 
 
 
-
-
+window
+|
 Document
 │
 ├── <html>
@@ -886,4 +886,6 @@ Document
 
 ### In the DOM (Document Object Model), everything is represented as a node. A node is an individual unit in the DOM tree, such as an element, text, attribute, or even a comment.
 
+
+### window is global object.
 
