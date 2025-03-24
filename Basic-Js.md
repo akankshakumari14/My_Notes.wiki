@@ -889,3 +889,156 @@ Document
 
 ### window is global object.
 
+
+
+
+### innerHTML , innerText , textContent
+
+<h1 id="head"><span style="display: none;">pagal</span>ak</h1>
+
+
+const head = document.getElementById("head");
+
+
+ console.log(head.innerHTML);   - output : <span style="display: none;">pagal</span>ak
+
+
+console.log(head.textContent);  -  output : pagalak
+
+
+ console.log(head.innerText);   - output : ak
+
+
+head.style.backgroundColor = "red"; - output : head id ka background red hogya
+
+
+head.innerText = "hii";    - output : ak (ak ke jgh hii aa gya)
+
+
+
+
+
+# DOM Selection Methods
+
+## 1. `document.getElementById()`  
+**Purpose:** Selects a single element by its unique `id`.
+
+**Example:**  
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <div id="uniqueElement">Hello World</div>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+**script.js:**  
+```js
+// Select the element with id "uniqueElement"
+var element = document.getElementById("uniqueElement");
+console.log(element.innerText); // Output: Hello World
+```
+
+---
+
+## 2. `document.getElementsByClassName()`  
+**Purpose:** Selects elements by their CSS class. Returns an `HTMLCollection`.
+
+**Example:**  
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <p class="example">This is a paragraph.</p>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+**script.js:**  
+```js
+// Access the first element with class "example"
+var element = document.getElementsByClassName("example")[0];
+console.log(element.innerText); // Output: This is a paragraph.
+```
+
+---
+
+## 3. `document.getElementsByTagName()`  
+**Purpose:** Selects elements by their HTML tag name. Returns an `HTMLCollection`.
+
+**Example:**  
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <p>First Paragraph</p>
+    <p>Second Paragraph</p>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+**script.js:**  
+```js
+// Access the first <p> element
+var element = document.getElementsByTagName("p")[0];
+console.log(element.innerText); // Output: First Paragraph
+```
+
+---
+
+## 4. `document.querySelector()`  
+**Purpose:** Selects the first element that matches a CSS selector.
+
+**Example:**  
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <div class="box">Box Example</div>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+**script.js:**  
+```js
+// Select the first element with class "box"
+var element = document.querySelector(".box");
+console.log(element.innerText); // Output: Box Example
+```
+
+---
+
+## 5. `document.querySelectorAll()`  
+**Purpose:** Selects all elements that match a CSS selector and returns a `NodeList`. (Here we access the first element for simplicity.)
+
+**Example:**  
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+**script.js:**  
+```js
+// Select all elements with class "box" and access the first one
+var element = document.querySelectorAll(".box")[0];
+console.log(element.innerText); // Output: Box 1
+```
+
+
+
