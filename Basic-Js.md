@@ -1044,6 +1044,8 @@ console.log(element.innerText); // Output: Box 1
 
 ### external js overides the inline js.
 
+### <h1 id="head" onclick="console.log('beautiful')">ak</h1>  // inline js
+
 
 <html>
 <body>
@@ -1065,17 +1067,20 @@ console.log(element.innerText); // Output: Box 1
 <h3>Definition</h3>
 <p><code inline="">addEventListener</code> is a method that allows multiple functions to run on the same event without replacing previous functions.</p>
 <h3>Example</h3>
-<pre><code class="language-html">&lt;button id="btn2"&gt;Click Me&lt;/button&gt;
-&lt;script&gt;
-  document.getElementById("btn2").addEventListener("click", function() {
-      alert("First Message!");
-  });
+const btnn = document.getElementById("head");
+btnn.addEventListener("click", function1);
 
-  document.getElementById("btn2").addEventListener("click", function() {
-      alert("Second Message!");
-  });
-&lt;/script&gt;
-</code></pre>
+const btnn2 = document.getElementById("head");
+btnn.addEventListener("click", function2);
+
+function function1() {
+    alert("First Message!");
+}
+
+function function2() {
+    alert("Second Message!");
+}
+
 <hr>
 <h2>Key Differences</h2>
 
@@ -1085,7 +1090,7 @@ Multiple Functions | ❌ No (replaces previous) | ✅ Yes (many allowed)
 Remove Function | ❌ Hard to remove | ✅ Easy to remove
 
 
-EndFragment-->
+
 </body>
 </html>
 
