@@ -1042,3 +1042,50 @@ console.log(element.innerText); // Output: Box 1
 
 
 
+### external js overides the inline js.
+
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>JavaScript: <code inline="">onclick</code> vs <code inline="">addEventListener</code></h1>
+<h2>What is <code inline="">onclick</code>?</h2>
+<h3>Definition</h3>
+<p><code inline="">onclick</code> is a JavaScript event handler that runs a function when an element is clicked. It allows only one function at a time.</p>
+<h3>Example</h3>
+<pre><code class="language-html">&lt;button id="btn1"&gt;Click Me&lt;/button&gt;
+&lt;script&gt;
+  let btnn = document.getElementById("btn1");
+   btnn.onclick = function() {
+      alert("Button clicked!");
+  };
+&lt;/script&gt;
+</code></pre>
+<hr>
+<h2>What is <code inline="">addEventListener</code>?</h2>
+<h3>Definition</h3>
+<p><code inline="">addEventListener</code> is a method that allows multiple functions to run on the same event without replacing previous functions.</p>
+<h3>Example</h3>
+<pre><code class="language-html">&lt;button id="btn2"&gt;Click Me&lt;/button&gt;
+&lt;script&gt;
+  document.getElementById("btn2").addEventListener("click", function() {
+      alert("First Message!");
+  });
+
+  document.getElementById("btn2").addEventListener("click", function() {
+      alert("Second Message!");
+  });
+&lt;/script&gt;
+</code></pre>
+<hr>
+<h2>Key Differences</h2>
+
+Feature | onclick | addEventListener
+-- | -- | --
+Multiple Functions | ❌ No (replaces previous) | ✅ Yes (many allowed)
+Remove Function | ❌ Hard to remove | ✅ Easy to remove
+
+
+EndFragment-->
+</body>
+</html>
+
