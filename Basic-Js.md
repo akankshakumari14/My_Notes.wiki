@@ -1094,3 +1094,100 @@ Remove Function | ❌ Hard to remove | ✅ Easy to remove
 </body>
 </html>
 
+
+
+### In case of addEventListner , eventobject milta button pe click krte hi.
+
+### e.target likhna tb koi property dena h .
+
+
+**JavaScript Examples: Changing Text Color Using Event Listeners**
+
+### **1. Change Text Color on Mouseover**
+```javascript
+document.getElementById("myText").addEventListener("mouseover", changeTextColor);
+
+function changeTextColor(event) {
+    event.target.style.color = "red"; // Change text color to red
+}
+
+document.getElementById("myText").addEventListener("mouseout", resetTextColor);
+
+function resetTextColor(event) {
+    event.target.style.color = "black"; // Reset text color to black
+}
+```
+**HTML:**
+```html
+<p id="myText">Hover over this text to change its color!</p>
+```
+
+### **2. Change Text Color on Click**
+```javascript
+document.getElementById("myText").addEventListener("click", changeTextColor);
+
+function changeTextColor(event) {
+    event.target.style.color = "blue"; // Change text color to blue
+    console.log("Text color changed to blue!");
+}
+```
+**HTML:**
+```html
+<p id="myText">Click this text to change its color!</p>
+```
+
+### **3. Toggle Text Color on Click**
+```javascript
+document.getElementById("myText").addEventListener("click", toggleTextColor);
+
+function toggleTextColor(event) {
+    if (event.target.style.color === "green") {
+        event.target.style.color = "black"; // Change back to black
+    } else {
+        event.target.style.color = "green"; // Change to green
+    }
+}
+```
+**HTML:**
+```html
+<p id="myText">Click me to toggle my color!</p>
+```
+
+
+
+### body pe e.target nhi chlega q ki ye parent class pe nhi chlta only class div pe chlta.
+
+
+
+**JavaScript confirm() and prompt() (With Example)**
+
+### **1. `confirm()`**
+The `confirm()` function shows a message with **OK** and **Cancel** buttons. If the user clicks **OK**, it returns **true**. If the user clicks **Cancel**, it returns **false**.
+
+### **2. `prompt()`**
+The `prompt()` function asks the user to enter some text. It returns what the user types. If the user clicks **Cancel**, it returns `null`.
+
+### **Example: Change Background Color Using `confirm()` and `prompt()`**
+```javascript
+const btnn = document.getElementById("head");
+const body = document.body;
+
+btnn.addEventListener("click", (e) => {
+    var isChangeColor = confirm("Do you want to change the background color of the body?");
+
+    if (isChangeColor) {
+        var change = prompt("Which color do you want?");
+
+        body.style.backgroundColor = `${change}`;
+    }
+});
+```
+
+
+
+
+
+
+
+
+
