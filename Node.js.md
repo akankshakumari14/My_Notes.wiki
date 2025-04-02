@@ -106,3 +106,52 @@ app.get('/contact', (req, res) => {
 })
 
 app.listen(3000);
+
+
+### html show krana using express
+
+Template Engine (EJS) Use Karna
+
+🔹 Step 1: EJS Install Karo
+
+🔹 Step 2: Views Folder Create Karo
+
+
+index.ejs
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Express Page</title>
+</head>
+<body>
+    <h1>Welcome, <%= name %>!</h1>
+</body>
+</html>
+
+
+server.js
+
+
+
+const express = require('express');
+
+const app = express();
+
+
+// EJS ko Template Engine set karo
+
+app.set("view engine", "ejs");
+
+app.get('/', (req, res) => {
+
+    res.render('index');
+
+})
+
+
+
+app.listen(3000);
