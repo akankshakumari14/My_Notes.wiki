@@ -810,8 +810,7 @@ numbers.forEach(function(num) {
 
 ✅ Output:
 
-Copy
-Edit
+
 1
 2
 3
@@ -824,9 +823,45 @@ Creates and returns a new array by modifying each element.
 
 Does not change the original array.
 
+✅ Syntax of map()
 
 
-Example: Double each number
+array.map(function(currentValue, index, array) {
+
+  // return element to be included in the new array
+
+}, thisArg);
+
+
+currentValue: The current element being processed.
+
+index (optional): The index of the current element.
+
+array (optional): The array map() was called on.
+
+thisArg (optional): Value to use as this when executing the function.
+
+
+Example1:-
+
+const students = [
+  { name: "Akanksha", age: 20 },
+  { name: "Priya", age: 22 },
+  { name: "Rahul", age: 21 }
+
+];
+
+const names = students.map(function(student) {
+
+  return student.name;
+
+});
+
+console.log(names); // Output: ["Akanksha", "Priya", "Rahul"]
+
+
+
+Example2: Double each number
 
 
 let numbers = [1, 2, 3, 4, 5];
