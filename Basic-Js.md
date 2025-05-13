@@ -300,7 +300,7 @@ console.log(Math.min(10, 2, 5, 8)); // 2
 
 console.log(Math.ceil(4.5)); // 5   ceil means up
 
-console.log(Math.floor(4.5)); //  4   floor means remove decimal part
+console.log(Math.floor(4.5)); //  4   floor means The numeric value you want to round down.
 
 console.log(Math.round(4.3)); //  4  round means nearest
 
@@ -320,7 +320,8 @@ console.log(Math.floor(Math.random() * 10) + 1); // Random number between 1 and 
 
 function generateOTP() {
 
-    return Math.floor(1000 + Math.random() * 9000);
+    return Math.floor(1000 + Math.random() * 9000);  // =1000 isiliye kr rhe qki math.random 0 se 1 tk create krega for usme 9000 mutliplt krene to kuch decimal mein aayega 0 se nhi chyiye isiliye 1000 plus kr rhe ab 4 digit ka number ayega
+
 
 }
 
@@ -944,7 +945,7 @@ Document
 const head = document.getElementById("head");
 
 
- console.log(head.innerHTML);   - output : <span style="display: none;">pagal</span>ak
+ console.log(head.innerHTML);   - output : <span style="display: none;">pagal</span>
 
 
 console.log(head.textContent);  -  output : pagalak
