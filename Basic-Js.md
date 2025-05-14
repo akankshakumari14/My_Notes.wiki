@@ -1101,10 +1101,19 @@ console.log(element.innerText); // Output: Box 1
 <h3>Example</h3>
 <pre><code class="language-html">&lt;button id="btn1"&gt;Click Me&lt;/button&gt;
 &lt;script&gt;
+ <button id="btn1">Click Me</button>
+
+<script>
   let btnn = document.getElementById("btn1");
-   btnn.onclick = function() {
-      alert("Button clicked!");
-  };
+
+  // Option 1: Using function reference
+  btnn.onclick = ak;
+
+  function ak() {
+    alert("Button clicked!");
+  }
+</script>
+
 &lt;/script&gt;
 </code></pre>
 <hr>
