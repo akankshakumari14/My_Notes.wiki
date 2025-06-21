@@ -1114,6 +1114,23 @@ console.log(element.innerText); // Output: Box 1
   }
 </script>
 
+
+addEventListener
+
+<button id="btn1">Click Me</button>
+
+<script>
+  let btnn = document.getElementById("btn1");
+
+  // ✅ Using addEventListener instead of onclick
+  btnn.addEventListener("click", ak);
+
+  function ak() {
+    alert("Button clicked!");
+  }
+</script>
+
+
 &lt;/script&gt;
 </code></pre>
 <hr>
