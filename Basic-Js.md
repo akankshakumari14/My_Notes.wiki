@@ -72,7 +72,7 @@ console.log('value of a is :' ,a );
 ## output -  not defined
 
 
-### In null if we initialize with null then give null , in undefined if we only declare variable not intialise then give undefined , in not defined if we don't recalere and initialise variable then give undefined . 
+### In null if we initialize with null then give null , in undefined if we only declare variable not intialise then give undefined , in not defined if we don't decalare and initialise variable then give undefined . 
 
 
 
